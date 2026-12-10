@@ -1,0 +1,24 @@
+# 🎧 v2.4.0 — **Midnight Vinyl**
+
+> *Spin up lossless audio, smarter queue transitions, and a refreshed late-night dark mode.*
+
+---
+
+### ✨ Headliners (New Features)
+* **Hi-Fi Lossless Engine:** Stream up to 24-bit/192kHz FLAC with zero-buffer track preloading.
+* **Harmonic Crossfade:** BPM- and key-aware transitions that blend tracks seamlessly like a live DJ set.
+* **Live Lyrics Sync 2.0:** Word-by-word karaoke highlighting with tap-to-seek on any verse.
+
+### 🎛️ Fine-Tuning (Improvements)
+* **35% faster cold launch** on iOS and Android.
+* **Redesigned Mini-Player** with gesture swipe-to-skip and instant favorite toggle.
+* **Offline Smart Cache** automatically downloads your top 50 heavy-rotation tracks on Wi-Fi.
+
+### 🐛 Static Removed (Bug Fixes)
+* Fixed an issue where Bluetooth metadata lagged behind track changes on car head units.
+* Resolved a rare audio stutter when switching between Wi-Fi and cellular mid-track.
+* Fixed album artwork clipping on dynamic island / lock-screen widgets.
+
+---
+
+**Full Changelog:** `v2.3.2...v2.4.0`
